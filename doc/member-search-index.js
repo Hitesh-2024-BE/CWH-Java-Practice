@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"Advance_Java","c":"JavaDocs_TAGS","l":"JavaDocs_TAGS()","u":"%3Cinit%3E()"},{"p":"Advance_Java","c":"JavaDocs_TAGS","l":"m(int)"},{"p":"Advance_Java","c":"JavaDocs_TAGS","l":"main(String[])","u":"main(java.lang.String[])"}];updateSearchResults();
